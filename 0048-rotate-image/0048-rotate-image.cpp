@@ -6,7 +6,7 @@ public:
         // int n;
         // vector<vector<int>> ans(n, vector<int>(n, 0));
         // for(int i = 0;i < n;i++){
-        //     for(int j = 0;i < n;i++){
+        //     for(int j = 0;i < n;j++){
         //         ans[j][n-i-1] = matrix[i][j];
         //     }
         // }
